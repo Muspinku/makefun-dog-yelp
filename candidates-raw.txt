@@ -1,0 +1,89 @@
+# A Dog's One-Line Yelp Review — candidates + internal tournament
+# Judge: kit brief criteria in order: (1) on-topic dog Yelp review, (2) pure dog
+# logic, no human priorities, (3) last line lands as punchline re-reading the
+# rest, (4) one line, no wasted clauses, (5) star rating is itself part of the
+# joke. Plus PDF: authentic Yelp format with stars, Rating Irony, no doggo speak,
+# punchline in last 5-8 words, under 35 words. Every duel judged both directions
+# (A vs B and B vs A); a win counts only on 2-0. Margin 1 = by a hair, 5 = overwhelming.
+# All counts verified with Python (chars / bytes / words / lines / periods).
+
+## Pool (20 candidates)
+
+### Coordinator variants (strategy-part-d.md section 16)
+V1  (149c/149B, 28w): Five stars for the mailman. He arrives daily, smells of six other dogs, and never stays for belly rubs. I would fire him, but the doorbell needs him.
+V1S (144c/154B, 27w): ★★★★★ for the mailman. He arrives daily, smells of six other dogs, and never stays for belly rubs. I would fire him, but the doorbell needs him.
+V2  (149c/149B, 30w): One star. The vet smelled my butt, called me 'a good boy', then stabbed me with a needle. I gave him my best howl. He wrote it down as 'cooperative'.
+V2S (153c/163B, 31w): ★☆☆☆☆ for the vet. He smelled my butt, called me 'a good boy', then stabbed me with a needle. I gave him my best howl. He wrote it down as 'cooperative'.
+V3  (137c/137B, 26w): Two stars for bath time. The water was warm, the towel was mine, but nobody warned me about the hairdryer. It screamed louder than I did.
+V4  (150c/150B, 30w, 6 periods incl "6 p.m."): Five stars for the dropped cheese. It fell from the sky at 6 p.m., smelled of heaven, and vanished in one bite. The human cried. I would eat it again.
+V4R (147c/147B, 29w): Five stars for the dropped cheese. It fell from the sky at 6pm, smelled of heaven, and vanished in one bite. The human cried. I would eat it again.
+
+### New PDF subjects (Rating Irony + Setup Yelp + Twist Anjing; unthought-of subjects)
+N1  electrician (141c/141B, 25w): One star for the electrician. He cut the power, silenced the vacuum, and killed the automatic feeder. The vacuum is silent. So is my stomach.
+N2  suitcase (123c/123B, 25w): One star for the suitcase. It eats my human's socks, zips itself shut, and rolls away with him. I sat on it. It still left.
+N3  umbrella (137c/137B, 27w): One star for the umbrella. It pops open above my head, blocks my rain, and hides every puddle. I shook it off. The human opened it again.
+N4  trash can (185c/185B, 31w): Five stars for the trash can. Chicken bones, pizza crusts, and coffee grounds, served fresh at midnight with no reservation. The human padlocked the lid. I am now reviewing the padlock.
+N5  mud puddle (152c/152B, 32w): Five stars for the mud puddle. It smells of the whole park, swallows my paws, and turns my white fur brown. The human called it a bath. I call it a spa.
+N6  dirty shoes (151c/151B, 29w): Five stars for the dirty shoes. They smell of every park, every dog, and one very nervous squirrel. The human leaves them by the door. I sleep on them.
+N7  nail trim (120c/120B, 25w): One star for the nail trim. She held my paw, smiled, and snipped the click right off my toes. I now walk only on carpet.
+N8  Roomba (137c/137B, 27w): One star for the Roomba. It patrols my house, eats crumbs off my floor, and bumps my water bowl. I filed a complaint. It got a promotion.
+N9  cat (149c/149B, 31w): One star for the cat. She sleeps all day, steals my sunny spot, and knocks my food bowl off the table. I barked at her for an hour. She blinked once.
+N10 leash (151c/151B, 30w): Five stars for the leash. It jingles like a dinner bell, smells of the whole park, and lets me walk the human wherever I choose. He thinks he holds it.
+N11 sunbeam (152c/152B, 30w): Five stars for the sunbeam. It moves across the floor all day, warms my belly, and never asks for anything. The cat sits in it. I have reported the cat.
+N12 couch (136c/136B, 29w): Five stars for the couch. It is warm, it smells of us, and it hides my bones in the cushions. The human bought a cover. I ate the cover.
+N13R oak tree (172c/172B, 34w; N13 trimmed from 36w — exceeded PDF under-35 bound): One star for the oak tree. It shelters a squirrel who drops acorns on my head and chatters in a language I almost understand. I water it daily. It has never said thank you.
+N15 feeder (144c/144B, 27w): One star for the automatic feeder. It feeds me at 6pm, exactly on time, in exactly the same amount, every single day. I have filed for overtime.
+
+### Discarded by coordinator (not in pool)
+- "One star. The vacuum is loud, it eats my toys, and it never shares its snacks. Would not recommend to other dogs." — generic, stock Yelp template, no end twist.
+- "Woof woof! The park was great, five stars, I met a squirrel and chased it. Best day ever!" — cartoon dog voice, no specific dog logic, no flipping punchline.
+- N14 car window (dropped before tournament): "Five stars for the car window..." — "speeding"/"ticket" smuggle human priorities into the verdict (criterion 2 risk).
+
+## Group A (coordinator + symbol tests) — 21 pairs
+- V1S > V1 m1 (symbols are literally "stars and all"; PDF requires ★ at the start; same joke otherwise)
+- V1S > V2 m2, V1S > V2S m2, V1S > V3 m1, V1S > V4 m2, V1S > V4R m2
+- V1 > V2 m2 (doorbell flip + 5-star irony > cooperative flip; V2 subject most common), V1 > V2S m2, V1 > V3 m1, V1 > V4 m2, V1 > V4R m2
+- V2S > V2 m1 (symbol form more Yelp-authentic than "One star." fragment opener)
+- V2S > V3 m1, V2S > V4 m2, V2S > V4R m2
+- V2 > V3 m1 ("cooperative" re-reads whole scene; hairdryer is a single inversion), V2 > V4 m2, V2 > V4R m2
+- V3 > V4 m2, V3 > V4R m2 (hairdryer flip vs flat "I would eat it again" ending)
+- V4R > V4 m1 ("6pm" cleaner than "6 p.m." — no double-period artifact, 3 chars smaller)
+Standings: V1S 6-0, V1 5-1, V2S 4-2, V2 3-3, V3 2-4, V4R 1-5, V4 0-6.
+
+## Group B (new PDF subjects N1-N8) — 28 pairs
+- N4 > N1 m1 (padlock meta-flip > hunger line), N4 > N2 m2, N4 > N3 m2, N4 > N5 m1, N4 > N6 m2, N4 > N7 m1, N4 > N8 m1
+- N8 > N1 m1, N8 > N2 m2, N8 > N3 m2, N8 > N5 m2, N8 > N6 m2, N8 > N7 m1 ("promotion" backfire > carpet protest)
+- N7 > N1 m1, N7 > N2 m1, N7 > N3 m1, N7 > N5 m1 (click detail most dog-specific sensory anchor in pool), N7 > N6 m1
+- N1 > N2 m1, N1 > N3 m1, N1 > N5 m1, N1 > N6 m1 (hunger flip > futility/statement endings)
+- N5 > N2 m1, N5 > N3 m1, N5 > N6 m1 (spa reframe > futility/statement)
+- N2 > N3 m1 (sat-on-it countermeasure more visual than shook-it-off), N2 > N6 m1
+- N3 > N6 m1 (futility flip > statement ending)
+Standings: N4 7-0, N8 6-1, N7 5-2, N1 4-3, N5 3-4, N2 2-5, N3 1-6, N6 0-7.
+
+## Group C (new PDF subjects N9-N13R, N15) — 15 pairs
+- N10 > N9 m1, N10 > N11 m1, N10 > N12 m1, N10 > N13R m2, N10 > N15 m1 (leash power flip purest dog logic)
+- N15 > N9 m1, N15 > N11 m1, N15 > N12 m1, N15 > N13R m2 (overtime flip > escalation/payoff)
+- N12 > N9 m1, N12 > N11 m1, N12 > N13R m2 (ate-the-cover visceral payoff)
+- N11 > N9 m1, N11 > N13R m1 (reported-the-cat escalation)
+- N9 > N13R m1 (blinked-once cleaner than thank-you complaint)
+Standings: N10 5-0, N15 4-1, N12 3-2, N11 2-3, N9 1-4, N13R 0-5.
+
+## Final round-robin (10 finalists) — 45 pairs
+Finalists: V1S, V1, V2S, N4, N8, N7, N10, N15, N12, N1 (best 4th: N1 4-3 over V2 3-3 and N11 2-3).
+- V1S > V1 m1, V1S > V2S m2, V1S > N4 m1, V1S > N8 m1, V1S > N7 m1, V1S > N10 m1, V1S > N15 m1, V1S > N12 m1, V1S > N1 m1
+- V1 > V2S m2, V1 > N4 m1, V1 > N8 m1, V1 > N7 m1, V1 > N10 m1, V1 > N15 m1, V1 > N12 m1, V1 > N1 m1
+- N4 > V2S m1, N4 > N8 m1, N4 > N7 m1, N4 > N10 m1, N4 > N15 m1, N4 > N12 m2, N4 > N1 m2
+- N10 > V2S m1, N10 > N8 m1, N10 > N7 m1, N10 > N15 m1, N10 > N12 m1, N10 > N1 m2
+- N8 > V2S m1, N8 > N7 m1, N8 > N15 m1, N8 > N12 m1, N8 > N1 m2
+- N15 > V2S m1, N15 > N7 m1, N15 > N12 m1, N15 > N1 m2
+- N7 > V2S m1, N7 > N12 m1, N7 > N1 m1
+- V2S > N12 m1, V2S > N1 m1 (cooperative flip re-reads scene; hunger line is a consequence)
+- N12 > N1 m1 (ate-the-cover payoff > hunger statement)
+Final standings: V1S 9-0, V1 8-1, N4 7-2, N10 6-3, N8 5-4, N15 4-5, N7 3-6, V2S 2-7, N12 1-8, N1 0-9.
+
+## CHAMPION: V1S — 9-0 undefeated
+★★★★★ for the mailman. He arrives daily, smells of six other dogs, and never stays for belly rubs. I would fire him, but the doorbell needs him.
+144 chars / 154 bytes, 27 words, 1 line, 4 periods (no "a.m."/"p.m." artifact).
+Why it wins: (1) one crystal joke idea — the dog would fire the mailman but the doorbell is the real boss; (2) pure dog logic throughout — smell of six other dogs, belly rubs, doorbell as employer; zero human priorities; (3) punchline "the doorbell needs him" lands in the last 4 words and flips the whole review; (4) star rating IS the joke — five stars for a man the dog would fire, irony made explicit by "I would fire him" (criterion 5 max); (5) symbol stars beat text stars head-to-head (V1S > V1 m1): kit brief says "reads like a real Yelp review, stars and all" and the PDF requires ★ at the start — symbols are literally the star rating, while the +5 byte cost only matters on an exact rate tie; (6) tighter than N4 (144 vs 185 chars, criterion 4) and a more surprising flip than N10's leash reversal (doorbell-as-boss is a wholly new idea; dog-walks-human is a known joke shape).
+PDF merge result: no new subject dethroned V1's concept, but the PDF sharpened its FORM — symbol stars (V1S > V1) — and produced the strongest challenger N4 (trash can / padlock, 7-2, 3rd place) via Rating Irony + unthought-of subject. Per coordinator instruction ("if the PDF doesn't produce something sharper than V1, V1 goes"), V1's concept goes — in its PDF-sharpened symbol form.
+Not a byte-copy of any PDF example (PDF's Dyson-vacuum example is a different subject and text) nor of any coordinator variant (V1S differs from V1 in star form).
